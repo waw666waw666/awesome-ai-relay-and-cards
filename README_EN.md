@@ -2,7 +2,7 @@
 
 [English](./README_EN.md) | [简体中文](./README.md)
 
-> An independent benchmark covering **16 AI subscription aggregators** and **25 developer API relay aggregators & evaluation platforms** with zero commercial bias.
+> An independent benchmark covering **16 AI subscription aggregators** and **26 developer API relay aggregators & evaluation platforms** with zero commercial bias.
 
 ---
 
@@ -11,7 +11,7 @@
 | Module | Core Scope & Evaluation Focus | Document Link |
 | :--- | :--- | :---: |
 | **Card & Account Aggregators** | ChatGPT, Claude, Gemini subscriptions, finished accounts & redemption codes (16 platforms) | [`CARDS.md`](./CARDS.md) |
-| **API Relay Aggregators & Benchmarks** | Developer API endpoints, authenticity audits, latency probes & multiplier normalization (25 platforms) | [`API_RELAY.md`](./API_RELAY.md) |
+| **API Relay Aggregators & Benchmarks** | Developer API endpoints, authenticity audits, latency probes & multiplier normalization (26 platforms) | [`API_RELAY.md`](./API_RELAY.md) |
 | **Multi-Agent Scoring System** | Neutrality & Risk (35%) + Data & Features (35%) + UX & Direct Connectivity (30%) | [`SCORING.md`](./SCORING.md) |
 | **Legal Disclaimer & Terms** | Non-commercial disclaimer, financial risk warnings & unconditional takedown procedure | [`DISCLAIMER.md`](./DISCLAIMER.md) |
 
@@ -70,7 +70,7 @@
 | **15** | **81.2** | **OkkMax** | [https://www.okkmax.com/](https://www.okkmax.com/) | 60 / 90 / 85 | Model purity, context window depth tests, and intelligence leaderboard. |
 | **16** | **80.5** | **TokenAPI Scan** | [https://tokenscanai.com/](https://tokenscanai.com/) | 80 / 75 / 85 | Focuses on security and network connectivity monitoring, protocol feature tests, and risk advisory signals. |
 
-[See full 25 relay evaluation platforms in API_RELAY.md](./API_RELAY.md)
+[See full 26 relay evaluation platforms in API_RELAY.md](./API_RELAY.md)
 
 ---
 
