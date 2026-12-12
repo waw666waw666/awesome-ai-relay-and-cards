@@ -2,7 +2,7 @@
 
 > 导航：[返回主页](./README.md) ｜ [卡网完整榜](./CARDS.md) ｜ [打分标准细则](./SCORING.md) ｜ [免责声明条款](./DISCLAIMER.md)
 
-本榜单专为开发者、企业与高频 API 用户整理，通过自动化网络探针与多维度综合评估，全量收录 25 家主流第三方 AI API 中转聚合、比价与评测导航平台，涵盖模型 Token 计费比价、可用率测速及多维特性分类。本项目不收录单一中转服务商或个人商户。
+本榜单专为开发者、企业与高频 API 用户整理，通过自动化网络探针与多维度综合评估，全量收录 26 家主流第三方 AI API 中转聚合、比价与评测导航平台，涵盖模型 Token 计费比价、可用率测速及多维特性分类。本项目不收录单一中转服务商或个人商户。
 
 ---
 
@@ -37,8 +37,9 @@
 | **18** | **80.2** | **API选** | [https://www.apixuan.com/](https://www.apixuan.com/) | 65 / 90 / 85 | 新手友好，提供精选推荐与常见客户端配置教程。 |
 | **19** | **79.5** | **AI API 公益站** | [https://bubblevv.github.io/ai-api-gongyi-nav/](https://bubblevv.github.io/ai-api-gongyi-nav/) | 50 / 90 / 90 | GitHub 开源公益导航，收集免费额度与签到中转。 |
 | **20** | **78.2** | **APIvs** | [https://apivs.si/](https://apivs.si/) | 65 / 90 / 85 | 基于真实请求测试可用率、首字延迟与协议兼容性。 |
-| **21** | **76.5** | **纯度AI** | [https://chunduai.com/](https://chunduai.com/) | 70 / 80 / 80 | 整合编程工具教程，同步 Veridrop 检测榜单。 |
-| **22** | **76.5** | **API搜** | [https://www.apisou.com/](https://www.apisou.com/) | 65 / 90 / 85 | 140+ 站点目录，按官转、开源、逆向标签分类。 |
+| **21** | **78.0** | **GPT-Rankings** | [https://github.com/lmdk321321/GPT-Rankings](https://github.com/lmdk321321/GPT-Rankings) | 60 / 90 / 85 | GitHub 开源横向榜单，收录 150 家中转，按倍率、智商测试通过率、官转等级、缓存命中率与号池类型分级，每周复核；注：维护者自营中转站列其榜单第 3 名，已公开利益声明，中立分据此扣减。 |
+| **22** | **76.5** | **纯度AI** | [https://chunduai.com/](https://chunduai.com/) | 70 / 80 / 80 | 整合编程工具教程，同步 Veridrop 检测榜单。 |
+| **23** | **76.5** | **API搜** | [https://www.apisou.com/](https://www.apisou.com/) | 65 / 90 / 85 | 140+ 站点目录，按官转、开源、逆向标签分类。 |
 
 ---
 
@@ -46,9 +47,9 @@
 
 | 排名 | 得分 | 平台名称 | 官网链接 | 简评 |
 | :---: | :---: | :--- | :--- | :--- |
-| **23** | **74.8** | **AI Relay Check** | [https://airelaycheck.com/](https://airelaycheck.com/) | 7 家站点深度对比，提供逐模型扣费证据。 |
-| **24** | **74.2** | **aiproxy.best** | [https://aiproxy.best/](https://aiproxy.best/) | 基础推荐对比，界面简洁。 |
-| **25** | **71.2** | **中转站竞技场** | [https://www.aiapipk.com/](https://www.aiapipk.com/) | 纯文本展示部分常见站点倍率，维护较少。 |
+| **24** | **74.8** | **AI Relay Check** | [https://airelaycheck.com/](https://airelaycheck.com/) | 7 家站点深度对比，提供逐模型扣费证据。 |
+| **25** | **74.2** | **aiproxy.best** | [https://aiproxy.best/](https://aiproxy.best/) | 基础推荐对比，界面简洁。 |
+| **26** | **71.2** | **中转站竞技场** | [https://www.aiapipk.com/](https://www.aiapipk.com/) | 纯文本展示部分常见站点倍率，维护较少。 |
 
 ---
 
