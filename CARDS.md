@@ -35,12 +35,12 @@
 | :---: | :---: | :--- | :--- | :--- |
 | **10** | **76.0** | **卡网大全** | [https://cardnav.xyz/](https://cardnav.xyz/) | 店铺收录全面，部分外部链接含推广参数，点击外链请核验实价。 |
 | **11** | **74.2** | **Aibijia** | [https://www.aibijia.org/](https://www.aibijia.org/) | 开源轻量，支持按模型和预算滑块筛选，店铺量较基础。 |
-| **12** | **71.5** | **AIprobe** | [https://aiprobe.yumeapi.cn/](https://aiprobe.yumeapi.cn/) | 开源探针框架，主要用于抓取发卡与接口基础元数据。 |
-| **13** | **69.5** | **AIGOOD 雷达** | [https://aigood.chat/price-radar](https://aigood.chat/price-radar) | 综合工具箱下属比价页，更新频次稍缓。 |
-| **14** | **69.5** | **链动小铺收录** | [https://ldxp.qizhang.org/](https://ldxp.qizhang.org/) | 个人整理的 Telegram 与发卡店铺静态链接，供备用检索。 |
-| **15** | **67.5** | **白嫖卡网比价** | [https://baipiao.org/price/](https://baipiao.org/price/) | 社区比价分流板块，部分国内直连网络偶受阻需代理。 |
-| **16** | **58.8** | **GrokCode** | [https://www.grokcode.cn/](https://www.grokcode.cn/) | 卡网与中转倍率雷达，主站证书直连偶受阻。 |
-| **—** | 待评测 | **数卡星球 (Shuka Planet)** | [https://shukaplanet.com/](https://shukaplanet.com/) | 开源比价站（GitHub 公开仓），Plus/Claude/Gemini/Grok/Cursor 每日报价，区分直充带质保与成品号口径，免密钥 JSON 接口与 llms.txt；站长自营商品单独标注披露，评分待维护者评测。 |
+| **12** | **73.3** | **数卡星球** | [https://shukaplanet.com/](https://shukaplanet.com/) | 开源比价站，每日聚合第三方报价（Plus 单类抓取约 497 条、收录 366 条），区分直充带质保与成品号口径，免密钥 JSON 接口与 llms.txt；站长自营 16688 店铺单独标注披露。维度分 65/80/75。 |
+| **13** | **71.5** | **AIprobe** | [https://aiprobe.yumeapi.cn/](https://aiprobe.yumeapi.cn/) | 开源探针框架，主要用于抓取发卡与接口基础元数据。 |
+| **14** | **69.5** | **AIGOOD 雷达** | [https://aigood.chat/price-radar](https://aigood.chat/price-radar) | 综合工具箱下属比价页，更新频次稍缓。 |
+| **15** | **69.5** | **链动小铺收录** | [https://ldxp.qizhang.org/](https://ldxp.qizhang.org/) | 个人整理的 Telegram 与发卡店铺静态链接，供备用检索。 |
+| **16** | **67.5** | **白嫖卡网比价** | [https://baipiao.org/price/](https://baipiao.org/price/) | 社区比价分流板块，部分国内直连网络偶受阻需代理。 |
+| **17** | **58.8** | **GrokCode** | [https://www.grokcode.cn/](https://www.grokcode.cn/) | 卡网与中转倍率雷达，主站证书直连偶受阻。 |
 
 ---
 
