@@ -40,6 +40,7 @@
 | **14** | **69.5** | **链动小铺收录** | [https://ldxp.qizhang.org/](https://ldxp.qizhang.org/) | 个人整理的 Telegram 与发卡店铺静态链接，供备用检索。 |
 | **15** | **67.5** | **白嫖卡网比价** | [https://baipiao.org/price/](https://baipiao.org/price/) | 社区比价分流板块，部分国内直连网络偶受阻需代理。 |
 | **16** | **58.8** | **GrokCode** | [https://www.grokcode.cn/](https://www.grokcode.cn/) | 卡网与中转倍率雷达，主站证书直连偶受阻。 |
+| **—** | 待评测 | **数卡星球 (Shuka Planet)** | [https://shukaplanet.com/](https://shukaplanet.com/) | 开源比价站（GitHub 公开仓），Plus/Claude/Gemini/Grok/Cursor 每日报价，区分直充带质保与成品号口径，免密钥 JSON 接口与 llms.txt；站长自营商品单独标注披露，评分待维护者评测。 |
 
 ---
 
