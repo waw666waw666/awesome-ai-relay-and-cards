@@ -1,5 +1,7 @@
 # 2026 AI 发卡比价 & API 中转站精选指南
 
+> 💬 交流群（Discord）：[点击加入](https://discord.gg/6PrcSSQBUr) —— 问题反馈、新版本通知、Muse 玩法交流
+
 [简体中文](./README.md) | [English](./README_EN.md)
 
 > 本项目全量收录并独立评测主流第三方 **AI 发卡聚合比价平台（17 家）** 与 **API 中转聚合与评测平台（26 家）**，纯技术实验与公开信息整理，零商业推广，无人工干预。
@@ -110,3 +112,8 @@
 ## 社区勘误
 
 若发现站点域名变更或状态失效，欢迎在 [Issues](https://github.com/waw666waw666/awesome-ai-relay-and-cards/issues) 提交反馈。
+
+
+## 交流群
+
+插件/项目问题反馈、新版本通知、Muse 玩法与免费额度交流，进 Discord 群：[点击加入](https://discord.gg/6PrcSSQBUr)
