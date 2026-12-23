@@ -1,6 +1,6 @@
 # 2026 AI 发卡比价 & API 中转站精选指南
 
-> 💬 交流群（Discord）：[点击加入](https://discord.gg/6PrcSSQBUr) —— 问题反馈、新版本通知、Muse 玩法交流
+> 💬 交流群（Discord）：[点击加入](https://discord.gg/6PrcSSQBUr) —— 问题反馈、新版本通知、Muse 玩法交流 ｜ QQ 交流群：`1130324020`
 
 [简体中文](./README.md) | [English](./README_EN.md)
 
@@ -116,4 +116,4 @@
 
 ## 交流群
 
-插件/项目问题反馈、新版本通知、Muse 玩法与免费额度交流，进 Discord 群：[点击加入](https://discord.gg/6PrcSSQBUr)
+插件/项目问题反馈、新版本通知、Muse 玩法与免费额度交流，进 Discord 群：[点击加入](https://discord.gg/6PrcSSQBUr) ｜ QQ 交流群：`1130324020`
