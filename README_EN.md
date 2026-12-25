@@ -2,7 +2,7 @@
 
 [English](./README_EN.md) | [简体中文](./README.md)
 
-> An independent benchmark covering **16 AI subscription aggregators** and **26 developer API relay aggregators & evaluation platforms** with zero commercial bias.
+> An independent benchmark covering **18 AI subscription aggregators** and **26 developer API relay aggregators & evaluation platforms** with zero commercial bias.
 
 ---
 
@@ -10,7 +10,7 @@
 
 | Module | Core Scope & Evaluation Focus | Document Link |
 | :--- | :--- | :---: |
-| **Card & Account Aggregators** | ChatGPT, Claude, Gemini subscriptions, finished accounts & redemption codes (16 platforms) | [`CARDS.md`](./CARDS.md) |
+| **Card & Account Aggregators** | ChatGPT, Claude, Gemini subscriptions, finished accounts & redemption codes (18 platforms) | [`CARDS.md`](./CARDS.md) |
 | **API Relay Aggregators & Benchmarks** | Developer API endpoints, authenticity audits, latency probes & multiplier normalization (26 platforms) | [`API_RELAY.md`](./API_RELAY.md) |
 | **Multi-Agent Scoring System** | Neutrality & Risk (35%) + Data & Features (35%) + UX & Direct Connectivity (30%) | [`SCORING.md`](./SCORING.md) |
 | **Legal Disclaimer & Terms** | Non-commercial disclaimer, financial risk warnings & unconditional takedown procedure | [`DISCLAIMER.md`](./DISCLAIMER.md) |
@@ -25,20 +25,23 @@
 
 | Rank | Score | Platform | Official URL | Dimension Scores (Neutral / Data / UX) | Core Architecture & Features |
 | :---: | :---: | :--- | :--- | :---: | :--- |
-| **1** | **93.0** | **PriceAI** | [https://priceai.cc/](https://priceai.cc/) | 80 / 100 / 100 | Open architecture, live stock curves, comprehensive price trends, clean category navigation. |
-| **2** | **93.0** | **9AIB (就爱比)** | [https://9aib.com/](https://9aib.com/) | 80 / 100 / 100 | Monitors 350+ audited merchant stores, active price-drop radar, comprehensive model coverage. |
-| **3** | **89.5** | **Shuita (水獭比价)** | [https://shuita.xyz/](https://shuita.xyz/) | 80 / 95 / 100 | Live aggregation across 130+ stores; physically isolated sponsored slots, transparent affiliate disclosures & audit trail, live probe latency metrics & regional FX normalization. |
+| **1** | **94.8** | **PriceAI** | [https://priceai.cc/](https://priceai.cc/) | 85 / 100 / 100 | Open architecture, live stock curves, comprehensive price trends, clean category navigation. |
+| **2** | **93.6** | **Ping4U** | [https://ping4u.cc/](https://ping4u.cc/) | 88 / 98 / 95 | Open-source (MIT) third-party aggregator; 6,818 live sale channels auto-verified every 3 hours, fee-included final prices, price history and abnormal-low-price filtering; sponsored links are partitioned and marked `rel="sponsored"`, with no direct selling or payment collection; also offers IP purity checks, an error database and an anti-ban guide. |
+| **3** | **93.0** | **9AIB (就爱比)** | [https://9aib.com/](https://9aib.com/) | 80 / 100 / 100 | Monitors 350+ audited merchant stores, active price-drop radar, comprehensive model coverage. |
+| **4** | **89.5** | **Shuita (水獭比价)** | [https://shuita.xyz/](https://shuita.xyz/) | 80 / 95 / 100 | Live aggregation across 130+ stores; physically isolated sponsored slots, transparent affiliate disclosures & audit trail, live probe latency metrics & regional FX normalization. |
 
 #### Tier 1 (Composite Score 78.0 ~ 87.9)
 
 | Rank | Score | Platform | Official URL | Dimension Scores (Neutral / Data / UX) | Core Architecture & Features |
 | :---: | :---: | :--- | :--- | :---: | :--- |
-| **4** | **87.2** | **OpenPrice** | [https://www.openprice.cc/](https://www.openprice.cc/) | 85 / 100 / 75 | Open-source comparison, 280+ merchant channels, real-time regional FX normalization. |
-| **5** | **82.0** | **AIFeeRadar** | [https://aifeeradar.com/](https://aifeeradar.com/) | 70 / 100 / 75 | Multi-dimensional matrix covering official subscriptions, regional tiers, and merchant quotes. |
-| **6** | **81.8** | **Relay Radar** | [https://aicodex.chat/radar](https://aicodex.chat/radar) | 65 / 100 / 80 | Independent sampling, explicit in-stock floor price tags, channel counts and risk ratings. |
-| **7** | **81.6** | **Zhitu Shijia (知途·拾价)** | [https://price.yufu.pub/](https://price.yufu.pub/) | 75 / 90 / 80 | Live multi-merchant stock aggregator with quote timestamps, fast direct connectivity, categorizing accounts, memberships, and auth services. |
-| **8** | **80.2** | **AIradar** | [https://airadar.vip/](https://airadar.vip/) | 70 / 90 / 80 | Weekly subscription market reports, price drop alerts, card-based interaction. |
-| **9** | **80.2** | **Biwu AI (比武 AI)** | [https://biwu.ai/](https://biwu.ai/) | 70 / 90 / 80 | Tracks 280+ stores, real-time conversion across 42 official regional pricing currencies. |
+| **5** | **87.2** | **OpenPrice** | [https://www.openprice.cc/](https://www.openprice.cc/) | 85 / 100 / 75 | Open-source comparison, 280+ merchant channels, real-time regional FX normalization. |
+| **6** | **82.0** | **AIFeeRadar** | [https://aifeeradar.com/](https://aifeeradar.com/) | 70 / 100 / 75 | Multi-dimensional matrix covering official subscriptions, regional tiers, and merchant quotes. |
+| **7** | **81.8** | **Relay Radar** | [https://aicodex.chat/radar](https://aicodex.chat/radar) | 65 / 100 / 80 | Independent sampling, explicit in-stock floor price tags, channel counts and risk ratings. |
+| **8** | **81.6** | **Zhitu Shijia (知途·拾价)** | [https://price.yufu.pub/](https://price.yufu.pub/) | 75 / 90 / 80 | Live multi-merchant stock aggregator with quote timestamps, fast direct connectivity, categorizing accounts, memberships, and auth services. |
+| **9** | **80.2** | **AIradar** | [https://airadar.vip/](https://airadar.vip/) | 70 / 90 / 80 | Weekly subscription market reports, price drop alerts, card-based interaction. |
+| **10** | **80.2** | **Biwu AI (比武 AI)** | [https://biwu.ai/](https://biwu.ai/) | 70 / 90 / 80 | Tracks 280+ stores, real-time conversion across 42 official regional pricing currencies. |
+
+[View all 18 card aggregators and the T2 alternatives](./CARDS.md)
 
 ---
 
