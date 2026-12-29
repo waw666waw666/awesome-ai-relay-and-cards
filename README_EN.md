@@ -53,7 +53,8 @@
 | :---: | :---: | :--- | :--- | :---: | :--- |
 | **1** | **91.5** | **GetCheapAI** | [https://www.getcheapai.com/zh-cn](https://www.getcheapai.com/zh-cn) | 85 / 95 / 95 | Live token pricing across 60+ relays and 398+ models, normalized per 1M input/output tokens with official discount ratios and IDE client tools zone. |
 | **2** | **88.5** | **API Ranking** | [https://apiranking.com/](https://apiranking.com/) | 80 / 95 / 90 | In-depth model response authenticity and degradation testing, billing audit records, and dynamic domain migration tracker. |
-| **3** | **87.5** | **EggStriker** | [https://www.eggstriker.com/ai-api](https://www.eggstriker.com/ai-api) | 80 / 95 / 85 | Comprehensive directory indexing 144 relay providers, filtered by use case, budget tier, and direct/proxy network status. |
+| **3** | **88.0** | **Zhongzhuancha** | [https://zhongzhuancha.com/](https://zhongzhuancha.com/) | 82 / 94 / 88 | Third-party relay monitoring aggregator: 33 providers profiled, 28 with real-call 72h availability and latency rankings, public data vs measured samples labeled separately; online connectivity checker, free API directory, open-source audit CLI and public benchmark dataset. |
+| **4** | **87.5** | **EggStriker** | [https://www.eggstriker.com/ai-api](https://www.eggstriker.com/ai-api) | 80 / 95 / 85 | Comprehensive directory indexing 144 relay providers, filtered by use case, budget tier, and direct/proxy network status. |
 
 #### Tier 1 (Composite Score 76.0 ~ 86.9)
 
