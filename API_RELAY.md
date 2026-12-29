@@ -12,7 +12,8 @@
 | :---: | :---: | :--- | :--- | :---: | :--- |
 | **1** | **91.5** | **GetCheapAI** | [https://www.getcheapai.com/zh-cn](https://www.getcheapai.com/zh-cn) | 85 / 95 / 95 | 覆盖 60+ 中转与 398+ 模型，按模型输入/输出 Token 单价与官方折扣率横向折算，提供编程工具专区与可用性监控。 |
 | **2** | **88.5** | **API Ranking** | [https://apiranking.com/](https://apiranking.com/) | 80 / 95 / 90 | 聚焦多模型实测对比与鉴别，提供长文本防降智实测记录、账单扣费核对，并持续跟踪各中转最新可用网址。 |
-| **3** | **87.5** | **EggStriker** | [https://www.eggstriker.com/ai-api](https://www.eggstriker.com/ai-api) | 80 / 95 / 85 | 全景收录 144 家中转服务商信息，支持按使用场景、价格档位与直连状态快速筛选，分类结构清晰。 |
+| **3** | **88.0** | **中转查** | [https://zhongzhuancha.com/](https://zhongzhuancha.com/) | 82 / 94 / 88 | 第三方中转监测聚合，33 家建档、28 家近 72 小时真实调用可用率与延迟排行，公开资料与实测采样口径分开标注；带在线连通性检测、免费 API 目录、开源审计 CLI 与公开监测数据集。 |
+| **4** | **87.5** | **EggStriker** | [https://www.eggstriker.com/ai-api](https://www.eggstriker.com/ai-api) | 80 / 95 / 85 | 全景收录 144 家中转服务商信息，支持按使用场景、价格档位与直连状态快速筛选，分类结构清晰。 |
 
 ---
 
