@@ -2,7 +2,7 @@
 
 > 导航：[返回主页](./README.md) ｜ [卡网完整榜](./CARDS.md) ｜ [打分标准细则](./SCORING.md) ｜ [免责声明条款](./DISCLAIMER.md)
 
-本榜单专为开发者、企业与高频 API 用户整理，通过自动化网络探针与多维度综合评估，全量收录 26 家主流第三方 AI API 中转聚合、比价与评测导航平台，涵盖模型 Token 计费比价、可用率测速及多维特性分类。本项目不收录单一中转服务商或个人商户。
+本榜单专为开发者、企业与高频 API 用户整理，通过自动化网络探针与多维度综合评估，全量收录 28 家主流第三方 AI API 中转聚合、比价与评测导航平台，涵盖模型 Token 计费比价、可用率测速及多维特性分类。本项目不收录单一中转服务商或个人商户。
 
 ---
 
@@ -52,6 +52,7 @@
 | **25** | **74.2** | **aiproxy.best** | [https://aiproxy.best/](https://aiproxy.best/) | 基础推荐对比，界面简洁。 |
 | **26** | **71.2** | **中转站竞技场** | [https://www.aiapipk.com/](https://www.aiapipk.com/) | 纯文本展示部分常见站点倍率，维护较少。 |
 | **27** | **70.0** | **PiCode AI** | [https://picode.ai](https://picode.ai) | 统一 API 接入 Claude/GPT/Gemini，兼容 Claude Code/Codex，微信支付宝按量付费，免费额度找客服领；新站未实测倍率与稳定性，待复核。 |
+| **28** | **70.5** | **Token大王** | [https://www.tokenbigking.com](https://www.tokenbigking.com) | API 价格对比/榜单工具，本身不售卖 API、不做中转；维护者称聚合三千多家渠道报价、每小时更新、排名不卖，数据覆盖与价格准确性待抽查复核。 |
 
 ---
 
