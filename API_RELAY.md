@@ -52,7 +52,7 @@
 | **25** | **74.2** | **aiproxy.best** | [https://aiproxy.best/](https://aiproxy.best/) | 基础推荐对比，界面简洁。 |
 | **26** | **71.2** | **中转站竞技场** | [https://www.aiapipk.com/](https://www.aiapipk.com/) | 纯文本展示部分常见站点倍率，维护较少。 |
 | **27** | **70.0** | **PiCode AI** | [https://picode.ai](https://picode.ai) | 统一 API 接入 Claude/GPT/Gemini，兼容 Claude Code/Codex，微信支付宝按量付费，免费额度找客服领；新站未实测倍率与稳定性，待复核。 |
-| **28** | **70.5** | **Token大王** | [https://www.tokenbigking.com](https://www.tokenbigking.com) | API 价格对比/榜单工具，本身不售卖 API、不做中转；维护者称聚合三千多家渠道报价、每小时更新、排名不卖，数据覆盖与价格准确性待抽查复核。 |
+| **28** | **69.5** | **Token大王** | [https://www.tokenbigking.com](https://www.tokenbigking.com) | API 价格对比/榜单工具，本身不售卖 API、不做中转；维护者称聚合三千多家渠道报价、每小时更新、排名不卖，数据覆盖与价格准确性待抽查复核。 |
 
 ---
 
